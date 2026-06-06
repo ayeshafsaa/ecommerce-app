@@ -5,7 +5,7 @@ A modern, responsive e-commerce application built with React...
 
 ## ⭐ Quick Links
 
-- 🌐 [Live Demo](your-url)
+- 🌐 [Live Demo](https://ecommerce-app-eosin-nu.vercel.app/)
 
 [Features]
 ✅ Shopping Cart
